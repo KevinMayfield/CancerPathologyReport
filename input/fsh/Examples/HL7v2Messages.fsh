@@ -222,6 +222,12 @@ Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 1"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-Histopathology-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/690S0"
+* identifier[=].value = "H23-41022"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "690S0"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#21855-2 "Primary site Cancer"
 * code.coding[+] = http://www.acme.org/CodeSystem/COSD#pCR6410 "Topography (SNOMED)"
@@ -293,6 +299,12 @@ Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 2"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-Histopathology-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/690S0"
+* identifier[=].value = "H23-41022"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "690S0"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#31205-8 "Histology ICD-O-3 Cancer"
 * code.coding[+] = http://www.acme.org/CodeSystem/COSD#pCR6420 "Morphology (SNOMED)"
@@ -311,6 +323,12 @@ Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 3"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-Histopathology-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/690S0"
+* identifier[=].value = "H23-41022"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "690S0"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#31206-6 "Behavior ICD-O-3 Cancer"
 * subject.reference = "urn:uuid:406dc7d1-959e-5d55-a070-38a20c82edc0"
@@ -376,6 +394,12 @@ Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 4"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-Histopathology-DiagnosticReport-3), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/690S0"
+* identifier[=].value = "H23-41022"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "690S0"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#81691-8 "MLH-1 Ag [Presence] in Cancer specimen by Immune stain"
 * code.coding[+] = http://www.acme.org/CodeSystem/COSD#pCR7020 "MLH1 Nuclear Expression Intact"
@@ -393,6 +417,12 @@ Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 5"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-Histopathology-DiagnosticReport-3), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/690S0"
+* identifier[=].value = "H23-41022"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "690S0"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#81694-2 "PMS2 Ag [Presence] in Cancer specimen by Immune stain"
 * code.coding[+] = http://www.acme.org/CodeSystem/COSD#pCR7030 "PMS2 Nuclear Expression Intact"
@@ -410,6 +440,12 @@ Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 6"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-Histopathology-DiagnosticReport-3), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/690S0"
+* identifier[=].value = "H23-41022"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "690S0"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#81692-6 "MSH-2 Ag [Presence] in Cancer specimen by Immune stain"
 * code.coding[+] = http://www.acme.org/CodeSystem/COSD#pCR7040 "MSH2 Nuclear Expression Intact"
@@ -427,6 +463,12 @@ Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 7"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-Histopathology-DiagnosticReport-3), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/690S0"
+* identifier[=].value = "H23-41022"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "690S0"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#81693-4 "MSH-6 Ag [Presence] in Cancer specimen by Immune stain"
 * code.coding[+] = http://www.acme.org/CodeSystem/COSD#pCR7050 "MSH6 Nuclear Expression Intact"
@@ -592,6 +634,12 @@ Title:      "Laboratory Report (LAB-3) - Full Blood Count with Result Copy - Obs
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-FBC-ResultCopy-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/POL01"
+* identifier[=].value = "LB26-552901"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "POL01"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#718-7 "Hemoglobin [Mass/volume] in Blood"
 * subject.reference = "urn:uuid:8abb28b0-4485-5207-9bb9-f89d3d88eb56"
@@ -613,6 +661,12 @@ Title:      "Laboratory Report (LAB-3) - Full Blood Count with Result Copy - Obs
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-FBC-ResultCopy-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/POL01"
+* identifier[=].value = "LB26-552901"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "POL01"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#6690-2 "Leukocytes [#/volume] in Blood by Automated count"
 * subject.reference = "urn:uuid:8abb28b0-4485-5207-9bb9-f89d3d88eb56"
@@ -634,6 +688,12 @@ Title:      "Laboratory Report (LAB-3) - Full Blood Count with Result Copy - Obs
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-FBC-ResultCopy-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/POL01"
+* identifier[=].value = "LB26-552901"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "POL01"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#751-8 "Neutrophils [#/volume] in Blood by Automated count"
 * subject.reference = "urn:uuid:8abb28b0-4485-5207-9bb9-f89d3d88eb56"
@@ -655,6 +715,12 @@ Title:      "Laboratory Report (LAB-3) - Full Blood Count with Result Copy - Obs
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-LAB3-FBC-ResultCopy-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/POL01"
+* identifier[=].value = "LB26-552901"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "POL01"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#777-3 "Platelets [#/volume] in Blood by Automated count"
 * subject.reference = "urn:uuid:8abb28b0-4485-5207-9bb9-f89d3d88eb56"
@@ -886,6 +952,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #corrected
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B3553 "HbA1c (IFCC traceable)"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -970,6 +1042,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B0300 "White blood cell (WBC) count"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -991,6 +1069,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B0307 "Haemoglobin (Hb)"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -1012,6 +1096,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B0314 "Platelet (PLT) count"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -1033,6 +1123,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B0306 "Red blood cell (RBC) count"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -1054,6 +1150,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B0308 "Haematocrit (Hct)"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -1075,6 +1177,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B0309 "Mean cell volume (MCV)"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -1096,6 +1204,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Pathology Result, adapted - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-PathologyResult-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/REM"
+* identifier[=].value = "914694928301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "REM"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/REM#B0310 "Mean cell haemoglobin (MCH)"
 * subject.reference = "urn:uuid:1afdc4ca-b4a4-5931-bad7-60a67126a20e"
@@ -1382,6 +1496,12 @@ Title:      "Laboratory Report (LAB-3) - DHCW Text Based Report, adapted - Obser
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-DHCW-TextReport-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/RBT"
+* identifier[=].value = "8005372251-1-M0007"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "RBT"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://www.acme.org/CodeSystem/RBT#RPT "Report line"
 * subject.reference = "urn:uuid:e6833d74-df72-53b5-ae7c-3fac2efc0cb4"
@@ -1619,6 +1739,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England HbA1c - Observation 1"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-HbA1c-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220130-007843"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#999791000000106 "Haemoglobin A1c level - International Federation of Clinical Chemistry and Laboratory Medicine standardised"
 * subject.reference = "urn:uuid:51375e90-72df-5a62-b44c-4b674a374462"
@@ -1856,6 +1982,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England CRP - Observation 1"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-CRP-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-004205"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1001371000000100 "Serum CRP (C reactive protein) level"
 * code.coding[+] = http://snomed.info/sct#1106741000000105 "CRP (C reactive protein) mass concentration in serum"
@@ -2090,6 +2222,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 1
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#997591000000109 "Serum total bilirubin level"
 * code.coding[+] = http://snomed.info/sct#1107221000000109 "Total bilirubin substance concentration in serum"
@@ -2111,6 +2249,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 2
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1000821000000103 "Serum albumin level"
 * code.coding[+] = http://snomed.info/sct#1105861000000106 "Albumin mass concentration in serum"
@@ -2132,6 +2276,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 3
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1000621000000104 "Serum alkaline phosphatase level"
 * code.coding[+] = http://snomed.info/sct#1106051000000106 "Alkaline phosphatase enzyme activity in serum"
@@ -2153,6 +2303,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 4
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1018251000000107 "Serum alanine aminotransferase level"
 * code.coding[+] = http://snomed.info/sct#1106081000000100 "Alanine aminotransferase enzyme activity in serum"
@@ -2226,6 +2382,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 5
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1000951000000103 "Serum urea level"
 * code.coding[+] = http://snomed.info/sct#1110281000000107 "Urea substance concentration in serum"
@@ -2247,6 +2409,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 6
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1000661000000107 "Serum sodium level"
 * code.coding[+] = http://snomed.info/sct#1107871000000107 "Sodium substance concentration in serum"
@@ -2268,6 +2436,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 7
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1000651000000109 "Serum potassium level"
 * code.coding[+] = http://snomed.info/sct#1107761000000109 "Potassium substance concentration in serum"
@@ -2289,6 +2463,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 8
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1000731000000107 "Serum creatinine level"
 * code.coding[+] = http://snomed.info/sct#1107001000000108 "Creatinine substance concentration in serum"
@@ -2310,6 +2490,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Observation 9
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-LFT-UandE-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220308-008902"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1011481000000105 "eGFR (estimated glomerular filtration rate) using creatinine Chronic Kidney Disease Epidemiology Collaboration equation per 1.73 square metres"
 * subject.reference = "urn:uuid:773d6c85-9d13-5dc6-8cc1-48979523d1d8"
@@ -2610,6 +2796,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England Lipids and HbA1c - Observat
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-Lipids-HbA1c-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220706-002378"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1005671000000105 "Serum cholesterol level"
 * code.coding[+] = http://snomed.info/sct#1106541000000101 "Cholesterol substance concentration in serum"
@@ -2630,6 +2822,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England Lipids and HbA1c - Observat
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-Lipids-HbA1c-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220706-002378"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1005681000000107 "Serum high density lipoprotein cholesterol level"
 * code.coding[+] = http://snomed.info/sct#1107681000000108 "HDL (high density lipoprotein) cholesterol substance concentration in serum"
@@ -2650,6 +2848,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England Lipids and HbA1c - Observat
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-Lipids-HbA1c-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220706-002378"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1015681000000109 "Serum cholesterol/high density lipoprotein ratio"
 * code.coding[+] = http://snomed.info/sct#1107741000000108 "HDL (high density lipoprotein) cholesterol/total cholesterol ratio in serum"
@@ -2668,6 +2872,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England Lipids and HbA1c - Observat
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-Lipids-HbA1c-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220706-002378"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1006191000000106 "Serum non high density lipoprotein cholesterol level"
 * code.coding[+] = http://snomed.info/sct#12021000237106 "Non-HDL (high density lipoprotein) cholesterol molar concentration in serum"
@@ -2740,6 +2950,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England Lipids and HbA1c - Observat
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-Lipids-HbA1c-DiagnosticReport-2), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220706-002378"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#999791000000106 "Haemoglobin A1c level - International Federation of Clinical Chemistry and Laboratory Medicine standardised"
 * subject.reference = "urn:uuid:7a3aa601-1d95-5a29-8bac-510d678f5538"
@@ -3003,6 +3219,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 1"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022541000000102 "Total white cell count"
 * code.coding[+] = http://snomed.info/sct#1110441000000100 "White blood cell count in blood"
@@ -3022,6 +3244,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 2"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022451000000103 "Red blood cell count"
 * subject.reference = "urn:uuid:40840042-5c08-5323-8892-ce1ab0ff820a"
@@ -3041,6 +3269,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 3"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022431000000105 "Haemoglobin estimation"
 * code.coding[+] = http://snomed.info/sct#1107511000000100 "Haemoglobin mass concentration in blood"
@@ -3061,6 +3295,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 4"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022291000000105 "Haematocrit"
 * code.coding[+] = http://snomed.info/sct#1111571000000101 "Haematocrit volume fraction of blood"
@@ -3081,6 +3321,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 5"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022491000000106 "MCV - Mean corpuscular volume"
 * code.coding[+] = http://snomed.info/sct#1491000237105 "Erythrocytes MCV (mean corpuscular volume) in blood"
@@ -3100,6 +3346,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 6"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022471000000107 "MCH - Mean corpuscular haemoglobin"
 * code.coding[+] = http://snomed.info/sct#1022471000000107 "MCH - Mean corpuscular haemoglobin"
@@ -3119,6 +3371,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 7"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022481000000109 "MCHC - Mean corpuscular haemoglobin concentration"
 * code.coding[+] = http://snomed.info/sct#1022481000000109 "MCHC - Mean corpuscular haemoglobin concentration"
@@ -3139,6 +3397,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 8"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022651000000100 "Platelet count"
 * code.coding[+] = http://snomed.info/sct#1108041000000107 "Platelet count in blood"
@@ -3158,6 +3422,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 9"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022551000000104 "Neutrophil count"
 * code.coding[+] = http://snomed.info/sct#1108071000000101 "Neutrophil count in blood"
@@ -3177,6 +3447,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 10"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022581000000105 "Lymphocyte count"
 * code.coding[+] = http://snomed.info/sct#67541000237108 "Lymphocyte count in blood"
@@ -3197,6 +3473,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 11"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022591000000107 "Monocyte count"
 * code.coding[+] = http://snomed.info/sct#1107991000000100 "Monocyte count in blood"
@@ -3217,6 +3499,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 12"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022561000000101 "Eosinophil count"
 * code.coding[+] = http://snomed.info/sct#1107391000000104 "Eosinophil count in blood"
@@ -3236,6 +3524,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England FBC - Observation 13"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-FBC-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220209-001369"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1022571000000108 "Basophil count"
 * code.coding[+] = http://snomed.info/sct#1106091000000103 "Basophil count in blood"
@@ -3549,6 +3843,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England HBsAg - Observation 1"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-HBsAg-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220311-003927"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1014211000000100 "Hepatitis B surface antigen level"
 * code.coding[+] = http://snomed.info/sct#51061000237103 "Hepatitis B surface antigen in serum qualitative result"
@@ -3777,6 +4077,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England HPV - Observation 1"
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-HPV-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220403-008209"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#50121000237101 "Human papilloma virus RNA nucleic acid amplification qualitative result"
 * subject.reference = "urn:uuid:471dc517-a1fb-5059-974a-e92228d5d403"
@@ -4048,6 +4354,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England GTT (unstructured) - Observ
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-GTT-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220210-000218"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#1005711000000106 "Glucose tolerance test"
 * subject.reference = "urn:uuid:502b150c-d487-5452-b64b-6a02ae623589"
@@ -4293,6 +4605,12 @@ Title:      "Laboratory Report (LAB-3) - NHS England Urine MC&S (unstructured) -
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-NHSE-UrineMCS-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/Y8J7D"
+* identifier[=].value = "REP-20220225-006301"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "Y8J7D"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#995581000000104 "Urinary microscopy, culture and sensitivities"
 * subject.reference = "urn:uuid:61aca9c4-c09d-5862-8a2a-a5bb4db0eff0"
@@ -4528,6 +4846,12 @@ Title:      "Laboratory Report (LAB-3) - Bowel Cancer Screening FIT - Observatio
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-FIT-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/HUB01"
+* identifier[=].value = "F25-118204"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "HUB01"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#27396-1 "Hemoglobin [Mass/mass] in Stool from gastrointestinal"
 * code.coding[+] = http://snomed.info/sct#1049361000000101 "Quantitative faecal immunochemical test"
@@ -4550,6 +4874,12 @@ Title:      "Laboratory Report (LAB-3) - Bowel Cancer Screening FIT - Observatio
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-FIT-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/HUB01"
+* identifier[=].value = "F25-118204"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "HUB01"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://loinc.org#29771-3 "Hemoglobin [Presence] in Stool from gastrointestinal lower by Immunoassay"
 * subject.reference = "urn:uuid:196af7f7-08a0-51e9-85d1-58f019e953f6"
@@ -4566,6 +4896,12 @@ Title:      "Laboratory Report (LAB-3) - Bowel Cancer Screening FIT - Observatio
 Description: "Fictitious example: a result (HL7 v2 OBX)."
 Usage:      #inline
 * status = #final
+// identifier: the report's (HL7v2Msg-FIT-DiagnosticReport-1), so a resend updates this Observation in place
+* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
+* identifier[=].system = "http://www.acme.org/diagnosticreport/identifiers/HUB01"
+* identifier[=].value = "F25-118204"
+* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
+* identifier[=].assigner.identifier.value = "HUB01"
 * category[laboratory] = http://terminology.hl7.org/CodeSystem/observation-category#laboratory
 * code.coding[+] = http://snomed.info/sct#368481000000103 "Bowel cancer screening programme: faecal occult blood result"
 * subject.reference = "urn:uuid:196af7f7-08a0-51e9-85d1-58f019e953f6"

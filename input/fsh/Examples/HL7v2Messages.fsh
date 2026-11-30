@@ -1671,7 +1671,7 @@ Title:      "Laboratory Report (LAB-3) - NHS England HbA1c - Patient"
 Description: "Fictitious example: the patient (HL7 v2 PID)."
 Usage:      #inline
 * identifier[+].system = "https://fhir.nhs.uk/Id/nhs-number"
-* identifier[=].value = "9999999468"
+* identifier[=].value = "9999999492"
 * identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#MR
 * identifier[=].value = "Y8J7D0381527"
 * identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
@@ -1913,7 +1913,7 @@ Title:      "Laboratory Report (LAB-3) - NHS England CRP - Patient"
 Description: "Fictitious example: the patient (HL7 v2 PID)."
 Usage:      #inline
 * identifier[+].system = "https://fhir.nhs.uk/Id/nhs-number"
-* identifier[=].value = "9999999468"
+* identifier[=].value = "9999999492"
 * identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#MR
 * identifier[=].value = "Y8J7D0381527"
 * identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
@@ -2154,7 +2154,7 @@ Title:      "Laboratory Report (LAB-3) - NHS England LFT and U&E - Patient"
 Description: "Fictitious example: the patient (HL7 v2 PID)."
 Usage:      #inline
 * identifier[+].system = "https://fhir.nhs.uk/Id/nhs-number"
-* identifier[=].value = "9999999468"
+* identifier[=].value = "9999999492"
 * identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#MR
 * identifier[=].value = "Y8J7D0381527"
 * identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
@@ -2728,7 +2728,7 @@ Title:      "Laboratory Report (LAB-3) - NHS England Lipids and HbA1c - Patient"
 Description: "Fictitious example: the patient (HL7 v2 PID)."
 Usage:      #inline
 * identifier[+].system = "https://fhir.nhs.uk/Id/nhs-number"
-* identifier[=].value = "9999999468"
+* identifier[=].value = "9999999492"
 * identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#MR
 * identifier[=].value = "Y8J7D0381527"
 * identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
@@ -4787,17 +4787,18 @@ Title:      "Laboratory Report (LAB-3) - Bowel Cancer Screening FIT - Patient"
 Description: "Fictitious example: the patient (HL7 v2 PID)."
 Usage:      #inline
 * identifier[+].system = "https://fhir.nhs.uk/Id/nhs-number"
-* identifier[=].value = "9737383192"
-* name.family = "MANCHESTER"
-* name.given = "Sansa"
-* birthDate = "1972-09-21"
-* gender = #female
-* address.line[+] = "Oxford Rd"
-* address.city = "MANCHESTER"
-* address.postalCode = "M13 9PL"
+* identifier[=].value = "9999999492"
+* name.family = "WELSH"
+* name.given = "Joel"
+* birthDate = "1972-08-23"
+* gender = #male
+* address.line[+] = "ACONBURY"
+* address.line[+] = "LARPOOL DRIVE"
+* address.city = "WHITBY"
+* address.postalCode = "YO22 4ND"
 * generalPractitioner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
-* generalPractitioner.identifier.value = "P84673"
-* generalPractitioner.display = "ANCOATS URBAN VILLAGE MEDICAL PRACTICE"
+* generalPractitioner.identifier.value = "B82033"
+* generalPractitioner.display = "PICKERING MEDICAL PRACTICE"
 
 Instance:   HL7v2Msg-FIT-Specimen-1
 InstanceOf: http://hl7.eu/fhir/laboratory/StructureDefinition/Specimen-eu-lab

@@ -81,7 +81,9 @@ Usage:      #inline
 * identifier[=].assigner.identifier.value = "R0A"
 * status = #active
 * intent = #order
+* category[+] = http://snomed.info/sct#108252007 "Laboratory procedure"
 * code.coding[+] = http://www.acme.org/CodeSystem/690S0#HISTO "Histopathology"
+* code.coding[+] = http://snomed.info/sct#306206005
 * subject.reference = "urn:uuid:9cd7128b-ad0c-5a39-aea1-3cb09521960c"
 * encounter.reference = "urn:uuid:166f1161-b412-51e2-9ef8-7348c79c0e67"
 * occurrenceDateTime = "2023-08-14T10:00:00+00:00"
@@ -205,7 +207,9 @@ Usage:      #inline
 * identifier[=].assigner.identifier.value = "690S0"
 * status = #completed
 * intent = #order
+* category[+] = http://snomed.info/sct#108252007 "Laboratory procedure"
 * code.coding[+] = http://www.acme.org/CodeSystem/690S0#HISTO "Histopathology"
+* code.coding[+] = http://snomed.info/sct#306206005
 * subject.reference = "urn:uuid:406dc7d1-959e-5d55-a070-38a20c82edc0"
 * encounter.reference = "urn:uuid:5e9af4d6-ae43-5064-8bf2-7b8ae694fd86"
 * occurrenceDateTime = "2023-08-14T10:00:00+00:00"
@@ -266,33 +270,6 @@ Usage:      #inline
 * presentedForm[=].data = "JVBERi0x"
 * presentedForm[=].title = "Cellular pathology report"
 
-Instance:   HL7v2Msg-LAB3-Histopathology-ServiceRequest-2
-InstanceOf: http://hl7.eu/fhir/laboratory/StructureDefinition/ServiceRequest-eu-lab
-Title:      "Laboratory Report (LAB-3) - Histopathology - ServiceRequest 2"
-Description: "Fictitious example: the order (HL7 v2 ORC/OBR)."
-Usage:      #inline
-* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#PLAC
-* identifier[=].system = "http://www.acme.org/servicerequest/R0A"
-* identifier[=].value = "1583320"
-* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
-* identifier[=].assigner.identifier.value = "R0A"
-* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
-* identifier[=].system = "http://www.acme.org/servicerequest/690S0"
-* identifier[=].value = "H23-41022"
-* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
-* identifier[=].assigner.identifier.value = "690S0"
-* status = #completed
-* intent = #order
-* code.coding[+] = http://loinc.org#77753-2 "Tumor morphology panel Cancer"
-* subject.reference = "urn:uuid:406dc7d1-959e-5d55-a070-38a20c82edc0"
-* encounter.reference = "urn:uuid:5e9af4d6-ae43-5064-8bf2-7b8ae694fd86"
-* occurrenceDateTime = "2023-08-14T10:00:00+00:00"
-* requester.type = "PractitionerRole"
-* requester.reference = "urn:uuid:a5971f10-38af-5605-b979-36174612eab2"
-* requester.identifier.system = "https://fhir.hl7.org.uk/Id/gmc-number"
-* requester.identifier.value = "C3456789"
-* requester.display = "Dr Samuel Darwin"
-
 Instance:   HL7v2Msg-LAB3-Histopathology-Observation-2
 InstanceOf: http://hl7.eu/fhir/laboratory/StructureDefinition/Observation-resultslab-eu-lab
 Title:      "Laboratory Report (LAB-3) - Histopathology - Observation 2"
@@ -349,7 +326,7 @@ Usage:      #inline
 * identifier[=].value = "H23-41022"
 * identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
 * identifier[=].assigner.identifier.value = "690S0"
-* basedOn.reference = "urn:uuid:2adcdb7a-8de9-57b6-938f-6f08a667a93e"
+* basedOn.reference = "urn:uuid:30133afa-d8b3-5dee-846e-02b244c68813"
 * status = #final
 * code.coding[+] = http://loinc.org#77753-2 "Tumor morphology panel Cancer"
 * subject.reference = "urn:uuid:406dc7d1-959e-5d55-a070-38a20c82edc0"
@@ -360,33 +337,6 @@ Usage:      #inline
 * performer.identifier.value = "690S0"
 * result[+].reference = "urn:uuid:44f4a121-0980-5161-adf6-8f73121ca0b6"
 * result[+].reference = "urn:uuid:f110fa9b-e712-5716-909d-9b5e00e6e385"
-
-Instance:   HL7v2Msg-LAB3-Histopathology-ServiceRequest-3
-InstanceOf: http://hl7.eu/fhir/laboratory/StructureDefinition/ServiceRequest-eu-lab
-Title:      "Laboratory Report (LAB-3) - Histopathology - ServiceRequest 3"
-Description: "Fictitious example: the order (HL7 v2 ORC/OBR)."
-Usage:      #inline
-* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#PLAC
-* identifier[=].system = "http://www.acme.org/servicerequest/R0A"
-* identifier[=].value = "1583320"
-* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
-* identifier[=].assigner.identifier.value = "R0A"
-* identifier[+].type = http://terminology.hl7.org/CodeSystem/v2-0203#FILL
-* identifier[=].system = "http://www.acme.org/servicerequest/690S0"
-* identifier[=].value = "H23-41022"
-* identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
-* identifier[=].assigner.identifier.value = "690S0"
-* status = #completed
-* intent = #order
-* code.coding[+] = http://www.acme.org/CodeSystem/690S0#MMR "Mismatch repair immunohistochemistry"
-* subject.reference = "urn:uuid:406dc7d1-959e-5d55-a070-38a20c82edc0"
-* encounter.reference = "urn:uuid:5e9af4d6-ae43-5064-8bf2-7b8ae694fd86"
-* occurrenceDateTime = "2023-08-14T10:00:00+00:00"
-* requester.type = "PractitionerRole"
-* requester.reference = "urn:uuid:a5971f10-38af-5605-b979-36174612eab2"
-* requester.identifier.system = "https://fhir.hl7.org.uk/Id/gmc-number"
-* requester.identifier.value = "C3456789"
-* requester.display = "Dr Samuel Darwin"
 
 Instance:   HL7v2Msg-LAB3-Histopathology-Observation-4
 InstanceOf: http://hl7.eu/fhir/laboratory/StructureDefinition/Observation-resultslab-eu-lab
@@ -490,7 +440,7 @@ Usage:      #inline
 * identifier[=].value = "H23-41022"
 * identifier[=].assigner.identifier.system = "https://fhir.nhs.uk/Id/ods-organization-code"
 * identifier[=].assigner.identifier.value = "690S0"
-* basedOn.reference = "urn:uuid:813deaff-6694-5e3c-ad59-1c1e4048af27"
+* basedOn.reference = "urn:uuid:30133afa-d8b3-5dee-846e-02b244c68813"
 * status = #final
 * code.coding[+] = http://www.acme.org/CodeSystem/690S0#MMR "Mismatch repair immunohistochemistry"
 * subject.reference = "urn:uuid:406dc7d1-959e-5d55-a070-38a20c82edc0"
@@ -529,16 +479,12 @@ Usage:      #example
 * entry[=].resource = HL7v2Msg-LAB3-Histopathology-Observation-1
 * entry[+].fullUrl = "urn:uuid:6d21c153-a0a0-58c7-b9f3-d48ef67118d4"
 * entry[=].resource = HL7v2Msg-LAB3-Histopathology-DiagnosticReport-1
-* entry[+].fullUrl = "urn:uuid:2adcdb7a-8de9-57b6-938f-6f08a667a93e"
-* entry[=].resource = HL7v2Msg-LAB3-Histopathology-ServiceRequest-2
 * entry[+].fullUrl = "urn:uuid:44f4a121-0980-5161-adf6-8f73121ca0b6"
 * entry[=].resource = HL7v2Msg-LAB3-Histopathology-Observation-2
 * entry[+].fullUrl = "urn:uuid:f110fa9b-e712-5716-909d-9b5e00e6e385"
 * entry[=].resource = HL7v2Msg-LAB3-Histopathology-Observation-3
 * entry[+].fullUrl = "urn:uuid:6234aba8-c5b0-5a70-99b5-c6a08c83a27f"
 * entry[=].resource = HL7v2Msg-LAB3-Histopathology-DiagnosticReport-2
-* entry[+].fullUrl = "urn:uuid:813deaff-6694-5e3c-ad59-1c1e4048af27"
-* entry[=].resource = HL7v2Msg-LAB3-Histopathology-ServiceRequest-3
 * entry[+].fullUrl = "urn:uuid:4093effa-9221-5bf0-abb1-085a111155de"
 * entry[=].resource = HL7v2Msg-LAB3-Histopathology-Observation-4
 * entry[+].fullUrl = "urn:uuid:904a310d-c4e9-5d67-8026-f35c3059dd7a"
